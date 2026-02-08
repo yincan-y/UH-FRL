@@ -1,0 +1,1 @@
+2024-10-19 at 10:31:38 | INFO | The list of model initialization parameters is {'no_cuda': False, 'seed': 42, 'epochs': 1000, 'lr': 0.01, 'weight_decay': 0.0005, 'hidden': 16, 'patience': 30, 'dropout': 0.5, 'dataset': 'datas/Alzheimer/Alzheimer.pkl', 'batch_size': 200, 'kfold': 5, 'task': "{'subtype0': ['NC_A'], 'subtype1': ['AD']}"}
